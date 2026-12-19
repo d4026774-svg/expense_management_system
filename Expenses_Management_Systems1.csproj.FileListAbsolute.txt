@@ -1,0 +1,7 @@
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\obj\Debug\Expenses_Management_Systems1.csproj.AssemblyReference.cache
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\obj\Debug\Expenses_Management_Systems1.csproj.CoreCompileInputs.cache
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\bin\Debug\Expenses_Management_Systems1.exe.config
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\bin\Debug\Expenses_Management_Systems1.exe
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\bin\Debug\Expenses_Management_Systems1.pdb
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\obj\Debug\Expenses_Management_Systems1.exe
+C:\Users\Abinaya\source\repos\Expenses_Management_Systems1\Expenses_Management_Systems1\obj\Debug\Expenses_Management_Systems1.pdb
